@@ -1,13 +1,16 @@
 # The Idea: 
-Basically the idea started that we wanted to create an interactive web-app that can render nice on all platform using React js and node js.
-Myself [@eomar21](https://github.com/username) and 
+Basically the idea started that _**We**_ wanted to create an interactive web-app that can show a proper comaprison of the most popular programming languages within the years, and also can render nice on all platform using React js and node js.
+
+# We: 
+Myself [@eomar21](https://github.com/username) working on the web app part, [@nmegrant](https://github.com/username),  working on data science part
+[@srikar0202](https://github.com/username) and [@candefunesm](https://github.com/username) all working on data science part.
 
 # How it evolved: 
 later after making a prototype that looked as like this https://ams-group08.github.io/find-your-language/, as bad as it looks it took time to understand the dynamics of react js, this instance is running on github pages which is for free.
 Things started to evolve and I wanted to use a framework that can be scalable and robust at the same time, so basically I moved to .net core6 framework instead of node js and the final product looked like this http://justwhocares.com/
 
 # The final product : 
-Is made by react js as mentioned before and we wanted to make the app as interactive as possible, so we added dark mode and light mode options, made sure using bootsrap5 to  make the rendering on the phones as good as on computers, we wanted the app to render the graphs nicely.
+Is made by react js and we wanted to make the app as interactive as possible, so we added dark mode and light mode options, made sure using bootsrap5 to  make the rendering on the phones as good as on computers, we wanted the app to render the graphs nicely.
 
 ![image](https://user-images.githubusercontent.com/25548321/155734556-5fc4f0c9-0a26-4488-8777-bebfc34ffed4.png)
 ![image](https://user-images.githubusercontent.com/25548321/155734604-12c9debb-6af1-4ca8-8b3a-87a2d3892815.png)
