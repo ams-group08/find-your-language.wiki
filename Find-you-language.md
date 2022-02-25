@@ -2,7 +2,7 @@
 Basically the idea started that _**We**_ wanted to create an interactive web-app that can show a proper comaprison of the most popular programming languages within the years, and also can render nice on all platform using React js and node js.
 
 # We: 
-Myself [@eomar21](https://github.com/username) working on the web app part, [@nmegrant](https://github.com/username),  working on data science part
+Myself [@eomar21](https://github.com/username) working on the web app part, [@nmegrant](https://github.com/username), 
 [@srikar0202](https://github.com/username) and [@candefunesm](https://github.com/username) all working on data science part.
 
 # How it evolved: 
