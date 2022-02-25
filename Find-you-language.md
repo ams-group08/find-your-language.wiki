@@ -39,7 +39,14 @@ and this is where the current instance is running from.
 then I had a domain not in use http://justwhocares.com/ hence came the name ( cheapest domain as possible :) ) so used https://aws.amazon.com/route53/ to basically to connect the instance to the domain.
 
 
+# Performance of the app : 
 
+As the app is running in aws on a very low spec instance ( to be cost efficient), the performance and resource needed by the app was being a factor to monitor over time.
+so this the instance specs : 
+![image](https://user-images.githubusercontent.com/25548321/155742773-d0827b79-3759-48b4-b526-d56ebc36df1c.png)
+
+and this is the app performance over time 
+![image](https://user-images.githubusercontent.com/25548321/155742743-30a0222d-5211-44bc-b71e-4675e11859e3.png)
 
 
 
